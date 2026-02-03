@@ -1,4 +1,4 @@
-# DWSIM Python Screening Task 2
+# DWSIM Python Automation
 
 Python-based automation framework for chemical process simulation using DWSIM, featuring parametric analysis of plug flow reactors and distillation columns.
 
@@ -41,8 +41,11 @@ The system performs parametric sweeps across operating conditions and generates 
 
 ### System Requirements
 - **Python**: 3.8 or 3.9 (required for pythonnet compatibility)
-- **DWSIM**: Version 8.0 or higher (optional - script includes fallback data)
+I used 3.9.13
+- **DWSIM**: Version 8.0 or higher 
+Used 8.0
 - **Operating System**: Windows 10 or higher
+Used Windows 11
 
 ### Python Dependencies
 ```
@@ -191,11 +194,7 @@ The results CSV includes the following fields:
 
 ## Author
 
-Aditi - Computer Science Student
-
-**Project Date**: February 2, 2026
-
-**Status**: Submission Ready
+Archita Bajpai
 
 ## License
 
